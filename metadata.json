@@ -1,0 +1,6 @@
+{
+  "name": "JH3DLAB",
+  "description": "Plataforma avançada para criação de modelos 3D a partir de imagens e textos alimentada pela API Tripo AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
